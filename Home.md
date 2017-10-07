@@ -7,18 +7,16 @@ Installation
 
 
 install git lfs (large file storage)
-  follow instructions here
-  after installation you should see something good for git lfs
-
-check networks/models directory, if .weights files are not downloaded, issue
-  git lfs fetch
+https://git-lfs.github.com/
   
-download wikification
+download Illinois wikifier
+https://cogcomp.org/page/software_view/Wikifier
 
 install keras with tensorflow
 https://www.pyimagesearch.com/2016/11/14/installing-keras-with-tensorflow-backend/
 
 install smatch 
+https://github.com/snowblink14/smatch
 
 modify system/daisylu_config.py to contain paths for your setup
 
