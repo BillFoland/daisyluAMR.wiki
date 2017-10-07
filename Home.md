@@ -1,14 +1,15 @@
 # daisyluAMR
 
-Hold off until this is tested (10/6/17)
-
 Installation
 ---
-
+Tested on macOS 10.12 (Sierra) and Linux 14.04 using Python 2.7.13 :: Anaconda 2.3.0.
+Before cloning this repository, 
 
 install git lfs (large file storage)
 https://git-lfs.github.com/
-  
+
+Then clone.
+
 download Illinois wikifier
 https://cogcomp.org/page/software_view/Wikifier
 
@@ -44,7 +45,7 @@ Test
 A set of files is provided to check installation and to demonstrate the format for
 sentence files and golden (eg. human generated) AMRs used to check parser output.  These are very short excerpts from the Little Prince corpus from https://amr.isi.edu/download.html.
 
-To run the test:
+To run the parse test using defaults:
 
     cd system
     python daisylu_main.py
@@ -52,6 +53,14 @@ To run the test:
 The system should run all five networks and create a file containing the AMR for each sentence, and then use smatch to compare parser output with golden output.  This should result in a smatch score of around 0.6519 
 
 sqlite, pandas, other python packages based on runtime errors
+
+to parse your sentences, first create a file with a format similar to the enclosed example and specify it on the command line with -i.  The golden file is specified with -g, and the output filename with -o.
+
+    cd system
+    python daisylu_main.py -i <sentenceFn> -o <outputFn> -g <goldenFn>
+
+
+
 
 
 
