@@ -41,12 +41,15 @@ modify system/daisylu_config.py to contain paths for your setup
 Test
 ----
 
-a set of files is provided, one with sentences and ids, the other with human generated AMR.
+A set of files is provided to check installation and to demonstrate the format for
+sentence files and golden (eg. human generated) AMRs used to check parser output.  These are very short excerpts from the Little Prince corpus from https://amr.isi.edu/download.html.
 
-cd system
-python daisylu_main.py
+To run the test:
 
-should result in a smatch score of around 0.6519 
+    cd system
+    python daisylu_main.py
+
+The system should run all five networks and create a file containing the AMR for each sentence, and then use smatch to compare parser output with golden output.  This should result in a smatch score of around 0.6519 
 
 sqlite, pandas, other python packages based on runtime errors
 
